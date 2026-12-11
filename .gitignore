@@ -1,0 +1,11 @@
+.gradle/
+.idea/
+**/build/
+local.properties
+*.iml
+.DS_Store
+Thumbs.db
+
+# Local-only Wake-on-LAN configuration (contains private LAN details)
+.local/
+/WakeOnLAN.ps1

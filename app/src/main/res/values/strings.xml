@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PC Wake</string>
+    <string name="app_subtitle">RÉVEIL SUR LE RÉSEAU LOCAL</string>
+    <string name="target_heading">PC FIXE</string>
+    <string name="target_name">PC CIBLE</string>
+    <string name="target_hardware">Wake-on-LAN</string>
+    <string name="target_details">MAC : %1$s\nBroadcast : %2$s\nUDP : %3$d</string>
+    <string name="wake_button">ALLUMER LE PC</string>
+    <string name="sending_button">ENVOI EN COURS…</string>
+    <string name="sending_status">Envoi des trois Magic Packets sur le Wi-Fi…</string>
+    <string name="sent_status">%1$d paquets de %2$d octets envoyés vers %3$s:%4$d.\n\nCela confirme l’envoi, pas le démarrage du PC.</string>
+    <string name="error_status">Échec de l’envoi : %1$s</string>
+    <string name="ready_status">Configuration prête. Connecte la tablette au Wi-Fi du réseau local du PC.</string>
+    <string name="config_required_status">Importe le fichier JSON ou saisis l’adresse MAC de ton PC dans Configuration.</string>
+    <string name="settings_button">CONFIGURATION</string>
+    <string name="protocol_note">3 Magic Packets · 500 ms entre les envois</string>
+    <string name="settings_title">Configuration</string>
+    <string name="settings_intro">Paramètres du PC à réveiller. Tu peux les saisir ou importer le fichier JSON créé depuis ton script PowerShell.</string>
+    <string name="mac_label">Adresse MAC</string>
+    <string name="broadcast_label">Adresse de broadcast IPv4</string>
+    <string name="port_label">Port UDP</string>
+    <string name="import_config_button">IMPORTER UN FICHIER JSON</string>
+    <string name="import_config_help">Sur ton PC, exécute Export-LocalConfig.ps1 avec ton fichier WakeOnLAN.ps1, puis transfère le JSON sur la tablette.</string>
+    <string name="import_config_success">Configuration importée et enregistrée.</string>
+    <string name="import_config_error">Impossible d’importer ce fichier : %1$s</string>
+    <string name="save_button">ENREGISTRER</string>
+    <string name="cancel_button">ANNULER</string>
+    <string name="invalid_port">Saisis un port entre 1 et 65535.</string>
+    <string name="invalid_configuration">Configuration invalide.</string>
+    <string name="settings_saved">Configuration enregistrée.</string>
+    <string name="widget_name">PC Wake</string>
+    <string name="widget_description">Envoie un paquet Wake-on-LAN à ton PC en un appui.</string>
+    <string name="widget_caption">PC CIBLE</string>
+    <string name="widget_accessibility_description">Envoyer un paquet Wake-on-LAN au PC cible</string>
+</resources>
